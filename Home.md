@@ -1,1 +1,1 @@
-Welcome to the msstPlatform wiki!
+Assignment1: [assignment](https://drive.google.com/open?id=1SiQAvGo85MPEBPJL-RwUpTBXLW2bGAHJ)
